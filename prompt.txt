@@ -1,0 +1,6 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun bounties,
+skip paid ones, follow the six-step workflow (scout, research, build fresh,
+test/mock-judge, verify checks green, submit and learn), autonomously and
+report only results. This session built the flight game entry fresh after
+the bounty opened, following the winner-pattern research brief (bush-pilot
+campaign: sorties, refits, storm fronts, land-or-divert, career log).
